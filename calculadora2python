@@ -1,0 +1,28 @@
+
+print("===== CALCULADORA =====")
+
+num1 = float(input("Introduce el primer número: "))
+operacion = input("Elige una operación (+, -, *, /): ")
+num2 = float(input("Introduce el segundo número: "))
+
+if operacion == "+":
+    resultado = num1 + num2
+    print("El resultado es:", resultado)
+
+elif operacion == "-":
+    resultado = num1 - num2
+    print("El resultado es:", resultado)
+
+elif operacion == "*":
+    resultado = num1 * num2
+    print("El resultado es:", resultado)
+
+elif operacion == "/":
+    if num2 != 0:
+        resultado = num1 / num2
+        print("El resultado es:", resultado)
+    else:
+        print("Error: no se puede dividir entre cero.")
+
+else:
+    print("Operación no válida.")
